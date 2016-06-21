@@ -8,7 +8,7 @@ TSupport is a bunch of clients we created for our [TSI](https://core.telegram.or
 
 First TSupport client was created for Windows desktops, but as our [TSI](https://core.telegram.org/tsi) volunteers use a great variety of Operating Systems, we made our best in order to create client versions for Linux and Mac as well.
 
-Keeping in mind that some of our volunteers have their own lives, family, job and so, and they may not have access to their personal computer, we thought that it would be useful to make a Web version, so they can have quick access to the support system whenever and wherever they want, from any device.
+Keeping in mind that some of our volunteers have their own lives, family, job and so, and they may not have access to their personal computer, we thought that it would be useful to make a Web version, so they can have quick access to the support system whenever and wherever they want, using **any device**.
 
 ## Features
 - **New dark theme**: Welcome to the Dark side!
