@@ -1,6 +1,6 @@
 ![Telegram logo](http://i.imgur.com/l9XpA82.png)
 
-This Wiki will guide you using TSupport Web and all of its features.
+This Wiki will guide you using [TSupport Web](https://rubenlagus.github.io/webogram) and all of its features.
 
 1. Logging in TSupport Web.
 2. First use of TSupport Web.
