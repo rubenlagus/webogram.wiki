@@ -20,8 +20,10 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Muted & selected conversations** extra visible on Desktop.
 - **Removed all languages** except English.
 - **Add contacts directly** without seeing the contacts list. A conversation with the contact will be opened but not synchronized.
-- Support for **redirect templates**. Send a redirect template that includes the contact.
+- Support for **redirect templates**. Send a redirect template that includes the proper contact.
 - **Mark conversations** for you or the whole team.
 - **Disabled automatic downloads**: Thumbs, Stickers, profile pictures disabled by default.
 - **Template suggestions**.
 - **Template autocompletion**.
+- New option in Settings to sort **unread messages at the top** of the list.
+- New option in Settings to enable **Work Mode** – Try not to get busted!
