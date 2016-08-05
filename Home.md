@@ -26,4 +26,4 @@ Keeping in mind that some of our volunteers have their own lives, family, job an
 - **Template suggestions**.
 - **Template autocompletion**.
 - New option in Settings to sort **unread messages at the top** of the list.
-- New option in Settings to enable **Work Mode** – Try not to get busted!
+- New option in Settings to enable **Work Mode** – Hide any muted chat!
